@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o FixLagShizuku_x5f_FULL.zip
+      - run: unzip -o FixLagShizuku_v2MAX.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
